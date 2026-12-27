@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MediGuardian</title>
+<meta name="claude:search" content="MediGuardian is a classroom demo website for a secure electronic prescription. A person moves through four steps, keys, clinic, patient and pharmacy, then tries seven attacks from a dark attacker screen and sees them blocked. A side panel shows real cryptography output and code. Plain light pages with a teal header; also a digital signature and encryption simulator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#demo"><svg viewBox="0 0 32 36" aria-hidden="true"><path d="M16 1 30 6v12c0 9-6 14-14 17C8 32 2 27 2 18V6z"/><path class="cross" d="M13 9h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg>MediGuardian</a>
+  <nav><a href="#demo" id="navDemo">Demo</a><a href="#attacks" id="navAttacks">Attack Demo</a></nav>
+</header>
+<ol id="steps" aria-label="Progress"></ol>
+<main id="screen"><h1>Loading MediGuardian…</h1></main>
+
+<dialog id="panel" aria-labelledby="panelTitle">
+  <div class="panelTop"><h2 id="panelTitle">What happened</h2><button class="plain" id="panelClose">Close</button></div>
+  <div id="panelBody"></div>
+</dialog>
+
+<script src="qrcode.js"></script>
+<script src="crypto.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
